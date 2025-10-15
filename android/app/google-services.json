@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510601308333",
+    "project_id": "shoes-9e4b8",
+    "storage_bucket": "shoes-9e4b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510601308333:android:2dfcd2906414ef2180fe24",
+        "android_client_info": {
+          "package_name": "com.example.shoes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqanMVbQLJuU19n-VW_MZh7kCGKUIDLsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
