@@ -1,2 +1,0 @@
-/Users/apple/shoes/build/.cxx/Debug/2y3q364g/armeabi-v7a/CMakeFiles/edit_cache.dir
-/Users/apple/shoes/build/.cxx/Debug/2y3q364g/armeabi-v7a/CMakeFiles/rebuild_cache.dir
